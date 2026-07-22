@@ -1,0 +1,52 @@
+{
+    "name": "legalise/gestor",
+    "description": "Portal personal organizador de clientes",
+    "type": "project",
+    "license": "MIT",
+
+    "require": {
+        "php": "^8.2",
+        "monolog/monolog": "^3.9",
+        "vlucas/phpdotenv": "^5.6",
+        "eftec/bladeone": "^4.18",
+        "bramus/router": "^1.6"
+    },
+
+    "require-dev": {
+        "symfony/var-dumper": "^7.3",
+        "phpunit/phpunit": "^11.5",
+        "fakerphp/faker": "^1.24",
+        "squizlabs/php_codesniffer": "^4.0",
+        "friendsofphp/php-cs-fixer": "^3.90"
+    },
+
+    "autoload": {
+        "psr-4": {
+            "Legalise\\": "src/"
+        }
+    },
+
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+
+    "authors": [
+        {
+            "name": "Ludwing Gedler",
+            "email": "lmgedlerr@gmail.com"
+        }
+    ],
+
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+
+    "config": {
+        "platform": {
+            "php": "8.2"
+        },
+        "sort-packages": true,
+        "optimize-autoloader": true
+    }
+}
